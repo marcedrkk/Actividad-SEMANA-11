@@ -1,0 +1,47 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/ema_background">
+
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <EditText android:id="@+id/editNombre"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="  Tu nombre/Seudónimo"
+            android:background="@drawable/edittext_ema"
+            android:textColor="#4E342E" android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/editMeta"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint=" ...masu yō ni"
+            android:background="@drawable/edittext_ema"
+            android:minLines="3" android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/editPaso"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint=" Primer paso para cumplirlo"
+            android:background="@drawable/edittext_ema"
+            android:minLines="2" android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button_ema"
+            android:text="Guardar deseo"
+            android:textColor="#FFFFFF"
+            />
+
+        <Button
+            android:id="@+id/btnVer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/button_ema"
+            android:text="Ver deseos guardados"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</ScrollView>
